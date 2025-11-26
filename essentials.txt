@@ -1,0 +1,2 @@
+Python 3.13.5
+pip install fastapi uvicorn httpx beautifulsoup4 jinja2
